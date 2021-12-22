@@ -32,6 +32,8 @@ To create a new page, create a new file in the corresponding folder using one of
 
 Content is structured in the YAML language, and otherwise written in HTML. 
 
+A page can be tested locally using `jekyll serve`.
+
 The preferred style is concise plain language wherever possible, with short paragraphs. Figures are encouraged and added to the [images](https://github.com/uncertainfutures/uncertainfutures.github.io/tree/master/images) folder. Links to other key concepts are encouraged, but the aim is to provide a targeted reference resource on decision making in the face of multiple plausible futures rather than comprehensive coverage of literature and related concepts.
 
 If in doubt, plain text under each heading in the template can be easily edited - don't feel obliged to get it right the first time.
